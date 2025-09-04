@@ -1,0 +1,49 @@
+# Large audio files (over 100MB limit)
+game/audio/RPG Towns Music & RPG Villages Music.mp3
+game/audio/*.mp3
+
+# Ren'Py cache and temporary files
+game/cache/
+*.rpyc
+*.rpymc
+
+# Save files
+game/saves/
+*.save
+
+# Log files
+*.log
+log.txt
+traceback.txt
+errors.txt
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large media files that might cause issues
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+
+# Project files that shouldn't be in version control
+*.prproj
+*.aep
+*.psd
